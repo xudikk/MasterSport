@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahsulot — Master Sport</title>
+  <meta name="claude:search" content="Master Sport mahsulot sahifasi shabloni: kattalashtiriladigan galereya, rang va o'lcham, o'lcham jadvali oynasi, muddatli to'lov, xususiyatlar, birga xarid qilinadiganlar, sharhlar va reyting, ko'rilgan mahsulotlar, pastki qotib turuvchi savat paneli.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="static/js/tw-config.js"></script>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="max-w-7xl mx-auto px-6">
+    <nav id="crumbs" class="pt-10 text-sm text-ink/45 font-semibold" aria-label="Yo'l"></nav>
+    <div id="pd" class="grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] gap-10 mt-6 items-start"></div>
+
+    <section id="features" class="mt-24" data-reveal></section>
+
+    <section class="mt-24 grid lg:grid-cols-12 gap-10" data-reveal>
+      <div class="lg:col-span-5">
+        <h2 class="font-display font-bold text-[34px] leading-tight tracking-tight">Xususiyatlar</h2>
+        <p class="text-ink/55 mt-3">Texnik ma'lumotlar va parvarish bo'yicha tavsiyalar.</p>
+      </div>
+      <dl id="specs" class="lg:col-span-7 bg-white rounded-[28px] px-8 py-2"></dl>
+    </section>
+
+    <section id="fbt" class="mt-24" data-reveal></section>
+
+    <section id="reviews" class="mt-24 scroll-mt-28" data-reveal></section>
+
+    <section class="mt-24" data-reveal>
+      <div class="flex items-end justify-between mb-8">
+        <h2 class="font-display font-bold text-[34px] tracking-tight">Sizga ham yoqishi mumkin</h2>
+        <a href="shop.html" class="font-bold">Katalog →</a>
+      </div>
+      <div id="related" class="snap-row"></div>
+    </section>
+
+    <section id="recent-wrap" class="mt-24 hidden" data-reveal>
+      <h2 class="font-display font-bold text-[28px] tracking-tight mb-8">Siz ko'rgan mahsulotlar</h2>
+      <div id="recent" class="snap-row"></div>
+    </section>
+  </main>
+
+  <div id="sticky-bar" class="fixed bottom-0 inset-x-0 z-30 translate-y-full transition duration-300 bg-white/95 backdrop-blur-xl border-t border-ink/10"></div>
+
+  <div id="site-footer"></div>
+
+  <script src="static/js/data.js"></script>
+  <script src="static/js/art.js"></script>
+  <script src="static/js/app.js"></script>
+  <script src="static/js/product.js"></script>
+</body>
+</html>

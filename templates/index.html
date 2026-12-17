@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master Sport — sport do'koni</title>
+  <meta name="claude:search" content="Master Sport sport do'koni uchun statik front-end: bosh sahifa, katalog, mahsulot sahifasi va savat. Qora va yashil-limon rangli zamonaviy minimalistik dizayn, krossovka, to'p, gantel va aksessuarlar. Internet-do'kon shabloni, e-commerce, onlayn magazin.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="static/js/tw-config.js"></script>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- ============ HERO SLAYDER ============ -->
+    <section class="relative bg-ink text-white overflow-hidden" aria-label="Asosiy takliflar">
+      <div class="glow absolute inset-0 opacity-70"></div>
+      <div id="hero" class="relative max-w-7xl mx-auto px-6 h-[680px]"></div>
+      <div class="absolute inset-x-0 bottom-0">
+        <div id="hero-nav" class="max-w-7xl mx-auto px-6 grid grid-cols-3 gap-6 pb-8"></div>
+      </div>
+    </section>
+
+    <!-- ============ LENTA ============ -->
+    <section class="bg-volt overflow-hidden" aria-label="Afzalliklar">
+      <div class="ticker flex w-max py-4 font-display font-bold text-[18px] whitespace-nowrap" id="ticker"></div>
+    </section>
+
+    <!-- ============ SPORT TURLARI ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-24" data-reveal>
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+        <h2 class="font-display font-bold text-[clamp(30px,3.6vw,44px)] leading-[1.05] tracking-tight max-w-xl">Sport turingizni tanlang</h2>
+        <p class="text-ink/55 max-w-sm">Har bir yo'nalish uchun alohida tanlangan krossovka, kiyim va jihozlar.</p>
+      </div>
+      <div id="sports" class="grid grid-cols-2 lg:grid-cols-4 gap-5 lg:grid-rows-2 lg:h-[620px]"></div>
+    </section>
+
+    <!-- ============ XARIDORLAR TANLOVI ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <h2 class="font-display font-bold text-[clamp(30px,3.6vw,44px)] leading-[1.05] tracking-tight">Xaridorlar tanlovi</h2>
+          <p class="text-ink/55 mt-3">Bu hafta eng ko'p savatga qo'shilgan mahsulotlar.</p>
+        </div>
+        <div class="flex items-center gap-3 max-w-full">
+          <div id="tabs" class="flex gap-1 bg-white rounded-full p-1.5 overflow-x-auto no-scrollbar" role="tablist"></div>
+          <button data-row="-1" class="hidden sm:grid w-12 h-12 rounded-full border border-ink/15 grid place-items-center hover:bg-ink hover:text-white transition" aria-label="Oldingi"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg></button>
+          <button data-row="1" class="hidden sm:grid w-12 h-12 rounded-full border border-ink/15 grid place-items-center hover:bg-ink hover:text-white transition" aria-label="Keyingi"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div id="best" class="snap-row"></div>
+    </section>
+
+    <!-- ============ OBRAZNI XARID QILING ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
+      <div id="look" class="grid lg:grid-cols-12 gap-6"></div>
+    </section>
+
+    <!-- ============ KUN TAKLIFI ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
+      <div id="deal" class="bg-ink text-white rounded-[40px] overflow-hidden grid lg:grid-cols-2"></div>
+    </section>
+
+    <!-- ============ TO'PLAM VA YANGILIKLAR ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-6 grid lg:grid-cols-2 gap-6" data-reveal>
+      <div id="bundle" class="bg-volt rounded-[40px] p-10 relative overflow-hidden min-h-[380px]"></div>
+      <a href="shop.html?tag=new" id="newcol" class="group bg-white rounded-[40px] p-10 relative overflow-hidden min-h-[380px] block"></a>
+    </section>
+
+    <!-- ============ KATEGORIYALAR ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
+      <div class="flex items-end justify-between mb-8">
+        <h2 class="font-display font-bold text-[clamp(30px,3.6vw,44px)] leading-[1.05] tracking-tight">Kategoriyalar</h2>
+        <a href="shop.html" class="font-bold flex items-center gap-1.5 hover:gap-3 transition-all">Butun katalog <span aria-hidden="true">→</span></a>
+      </div>
+      <div id="categories" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4"></div>
+    </section>
+
+    <!-- ============ AFZALLIKLAR ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
+      <div id="perks" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </section>
+
+    <!-- ============ JURNAL ============ -->
+    <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <h2 class="font-display font-bold text-[clamp(30px,3.6vw,44px)] leading-[1.05] tracking-tight">Jurnal</h2>
+          <p class="text-ink/55 mt-3">Jihoz tanlash va mashg'ulot bo'yicha foydali maqolalar.</p>
+        </div>
+        <a href="blog.html" class="font-bold flex items-center gap-1.5 hover:gap-3 transition-all">Barcha maqolalar <span aria-hidden="true">→</span></a>
+      </div>
+      <div id="posts" class="grid md:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="static/js/data.js"></script>
+  <script src="static/js/art.js"></script>
+  <script src="static/js/app.js"></script>
+  <script src="static/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog — Master Sport</title>
+  <meta name="claude:search" content="Master Sport katalogi: kategoriya, sport turi, narx, rang va o'lcham bo'yicha filtrlash, saralash, panjara va ro'yxat ko'rinishi, ko'proq yuklash. Internet-do'kon katalog shabloni.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="static/js/tw-config.js"></script>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="max-w-7xl mx-auto px-6">
+    <div id="head"></div>
+    <div id="sport-chips" class="flex flex-wrap gap-2 -mt-2 mb-8"></div>
+
+    <div class="grid lg:grid-cols-[280px_minmax(0,1fr)] gap-8 items-start">
+      <div id="f-overlay" class="fixed inset-0 bg-ink/50 z-50 hidden lg:hidden"></div>
+      <aside id="filters" class="fixed inset-y-0 left-0 z-50 w-[88%] max-w-sm overflow-y-auto -translate-x-full transition duration-300 lg:transition-none lg:translate-x-0 lg:static lg:w-auto lg:max-w-none lg:overflow-visible lg:z-auto bg-white lg:rounded-[28px] p-6 lg:sticky lg:top-28 space-y-7" aria-label="Filtrlar">
+        <div class="flex items-center justify-between lg:hidden"><span class="font-display font-bold text-xl">Filtrlar</span><button data-filters-close class="w-10 h-10 rounded-full bg-paper grid place-items-center" aria-label="Yopish">✕</button></div>
+        <div>
+          <label for="f-q" class="font-bold text-sm">Qidirish</label>
+          <input id="f-q" type="search" placeholder="Nomi bo'yicha…" class="mt-2 w-full h-11 rounded-xl bg-paper px-4 text-[16px] outline-none border border-transparent focus:border-ink/20 focus:bg-white">
+        </div>
+        <div><div class="font-bold text-sm mb-2">Kategoriya</div><div id="f-cats" class="space-y-1"></div></div>
+        <div>
+          <div class="font-bold text-sm mb-2">Narx, so'm</div>
+          <div class="grid grid-cols-2 gap-2">
+            <input id="f-min" type="number" min="0" step="10000" placeholder="dan" aria-label="Eng kam narx" class="h-11 rounded-xl bg-paper px-3 text-[16px] outline-none border border-transparent focus:border-ink/20">
+            <input id="f-max" type="number" min="0" step="10000" placeholder="gacha" aria-label="Eng ko'p narx" class="h-11 rounded-xl bg-paper px-3 text-[16px] outline-none border border-transparent focus:border-ink/20">
+          </div>
+          <div id="f-presets" class="flex flex-wrap gap-1.5 mt-2"></div>
+        </div>
+        <div><div class="font-bold text-sm mb-3">Rang</div><div id="f-colors" class="flex flex-wrap gap-2"></div></div>
+        <div><div class="font-bold text-sm mb-3">O'lcham</div><div id="f-sizes" class="flex flex-wrap gap-1.5"></div></div>
+        <div id="f-flags" class="space-y-3"></div>
+        <div class="grid gap-2">
+          <button data-filters-close class="lg:hidden w-full h-12 rounded-full bg-ink text-white font-bold">Natijalarni ko'rish</button>
+          <button id="f-reset" class="w-full h-11 rounded-full border border-ink/15 font-bold hover:bg-paper transition">Filtrlarni tozalash</button>
+        </div>
+      </aside>
+
+      <section>
+        <div class="flex flex-wrap items-center gap-3 mb-5">
+          <button data-filters-open class="lg:hidden h-11 px-5 rounded-full bg-ink text-white font-bold flex items-center gap-2">Filtrlar</button>
+          <span id="count" class="text-ink/55 font-semibold"></span>
+          <div class="ml-auto flex items-center gap-2">
+            <label class="sr-only" for="sort">Saralash</label>
+            <select id="sort" class="h-11 rounded-full bg-white px-5 pr-10 font-bold text-[15px] outline-none border border-ink/10 cursor-pointer">
+              <option value="pop">Ommabop</option><option value="cheap">Avval arzonlari</option><option value="exp">Avval qimmatlari</option><option value="disc">Eng katta chegirma</option><option value="rate">Reyting bo'yicha</option>
+            </select>
+            <div id="view" class="hidden sm:flex bg-white rounded-full p-1 border border-ink/10"></div>
+          </div>
+        </div>
+        <div id="chips" class="flex flex-wrap gap-2 mb-5"></div>
+        <div id="grid" class="grid grid-cols-2 xl:grid-cols-3 gap-5"></div>
+        <div id="more-wrap" class="text-center mt-10"></div>
+        <div id="empty" class="hidden bg-white rounded-[28px] p-16 text-center">
+          <p class="font-display font-bold text-2xl">Hech narsa topilmadi</p>
+          <p class="text-ink/55 mt-2">Filtrlarni o'zgartirib ko'ring yoki barcha mahsulotlarni ko'ring.</p>
+          <button id="empty-reset" class="mt-6 h-12 px-6 rounded-full bg-ink text-white font-bold">Barcha mahsulotlar</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="static/js/data.js"></script>
+  <script src="static/js/art.js"></script>
+  <script src="static/js/app.js"></script>
+  <script src="static/js/shop.js"></script>
+</body>
+</html>
