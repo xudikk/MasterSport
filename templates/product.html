@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -5,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mahsulot — Master Sport</title>
   <meta name="claude:search" content="Master Sport mahsulot sahifasi shabloni: kattalashtiriladigan galereya, rang va o'lcham, o'lcham jadvali oynasi, muddatli to'lov, xususiyatlar, birga xarid qilinadiganlar, sharhlar va reyting, ko'rilgan mahsulotlar, pastki qotib turuvchi savat paneli.">
-  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{% static 'static/img/favicon.svg' %}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="static/js/tw-config.js"></script>
-  <link rel="stylesheet" href="static/css/style.css">
+  <script src="{% static 'static/js/tw-config.js' %}"></script>
+  <link rel="stylesheet" href="{% static 'static/css/style.css' %}">
 </head>
 <body>
   <div id="site-header"></div>
@@ -37,7 +38,7 @@
     <section class="mt-24" data-reveal>
       <div class="flex items-end justify-between mb-8">
         <h2 class="font-display font-bold text-[34px] tracking-tight">Sizga ham yoqishi mumkin</h2>
-        <a href="shop.html" class="font-bold">Katalog →</a>
+        <a href="{% url 'shop' %}" class="font-bold">Katalog →</a>
       </div>
       <div id="related" class="snap-row"></div>
     </section>
@@ -52,9 +53,9 @@
 
   <div id="site-footer"></div>
 
-  <script src="static/js/data.js"></script>
-  <script src="static/js/art.js"></script>
-  <script src="static/js/app.js"></script>
-  <script src="static/js/product.js"></script>
+  <script src="{% static 'static/js/data.js' %}"></script>
+  <script src="{% static 'static/js/art.js' %}"></script>
+  <script src="{% static 'static/js/app.js' %}"></script>
+  <script src="{% static 'static/js/product.js' %}"></script>
 </body>
 </html>

@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -5,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Katalog — Master Sport</title>
   <meta name="claude:search" content="Master Sport katalogi: kategoriya, sport turi, narx, rang va o'lcham bo'yicha filtrlash, saralash, panjara va ro'yxat ko'rinishi, ko'proq yuklash. Internet-do'kon katalog shabloni.">
-  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{% static 'static/img/favicon.svg' %}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="static/js/tw-config.js"></script>
-  <link rel="stylesheet" href="static/css/style.css">
+  <script src="{% static 'static/js/tw-config.js' %}"></script>
+  <link rel="stylesheet" href="{% static 'static/css/style.css' %}">
 </head>
 <body>
   <div id="site-header"></div>
@@ -72,9 +73,9 @@
 
   <div id="site-footer"></div>
 
-  <script src="static/js/data.js"></script>
-  <script src="static/js/art.js"></script>
-  <script src="static/js/app.js"></script>
-  <script src="static/js/shop.js"></script>
+  <script src="{% static 'static/js/data.js' %}"></script>
+  <script src="{% static 'static/js/art.js' %}"></script>
+  <script src="{% static 'static/js/app.js' %}"></script>
+  <script src="{% static 'static/js/shop.js' %}"></script>
 </body>
 </html>
