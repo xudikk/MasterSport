@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -5,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Master Sport — sport do'koni</title>
   <meta name="claude:search" content="Master Sport sport do'koni uchun statik front-end: bosh sahifa, katalog, mahsulot sahifasi va savat. Qora va yashil-limon rangli zamonaviy minimalistik dizayn, krossovka, to'p, gantel va aksessuarlar. Internet-do'kon shabloni, e-commerce, onlayn magazin.">
-  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{% static 'static/img/favicon.svg' %}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="static/js/tw-config.js"></script>
-  <link rel="stylesheet" href="static/css/style.css">
+  <script src="{% static 'static/js/tw-config.js' %}"></script>
+  <link rel="stylesheet" href="{% static 'static/css/style.css' %}">
 </head>
 <body>
   <div id="site-header"></div>
@@ -69,14 +70,14 @@
     <!-- ============ TO'PLAM VA YANGILIKLAR ============ -->
     <section class="max-w-7xl mx-auto px-6 mt-6 grid lg:grid-cols-2 gap-6" data-reveal>
       <div id="bundle" class="bg-volt rounded-[40px] p-10 relative overflow-hidden min-h-[380px]"></div>
-      <a href="shop.html?tag=new" id="newcol" class="group bg-white rounded-[40px] p-10 relative overflow-hidden min-h-[380px] block"></a>
+      <a href="{% url 'shop' %}?tag=new" id="newcol" class="group bg-white rounded-[40px] p-10 relative overflow-hidden min-h-[380px] block"></a>
     </section>
 
     <!-- ============ KATEGORIYALAR ============ -->
     <section class="max-w-7xl mx-auto px-6 mt-28" data-reveal>
       <div class="flex items-end justify-between mb-8">
         <h2 class="font-display font-bold text-[clamp(30px,3.6vw,44px)] leading-[1.05] tracking-tight">Kategoriyalar</h2>
-        <a href="shop.html" class="font-bold flex items-center gap-1.5 hover:gap-3 transition-all">Butun katalog <span aria-hidden="true">→</span></a>
+        <a href="{% url 'shop' %}" class="font-bold flex items-center gap-1.5 hover:gap-3 transition-all">Butun katalog <span aria-hidden="true">→</span></a>
       </div>
       <div id="categories" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4"></div>
     </section>
@@ -101,9 +102,9 @@
 
   <div id="site-footer"></div>
 
-  <script src="static/js/data.js"></script>
-  <script src="static/js/art.js"></script>
-  <script src="static/js/app.js"></script>
-  <script src="static/js/home.js"></script>
+  <script src="{% static 'static/js/data.js' %}"></script>
+  <script src="{% static 'static/js/art.js' %}"></script>
+  <script src="{% static 'static/js/app.js' %}"></script>
+  <script src="{% static 'static/js/home.js' %}"></script>
 </body>
 </html>
