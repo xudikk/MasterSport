@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
+  {% load static %}
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kirish — Master Sport</title>
   <meta name="claude:search" content="Master Sport kirish va ro'yxatdan o'tish shabloni: ikkiga bo'lingan ekran, telefon va parol formasi, tablar.">
-  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{% static 'static/img/favicon.svg' %}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="static/js/tw-config.js"></script>
-  <link rel="stylesheet" href="static/css/style.css">
+  <script src="{% static 'static/js/tw-config.js'%}"></script>
+  <link rel="stylesheet" href="{% static 'static/css/style.css' %}">
 </head>
 <body data-page="login">
   <div id="site-header"></div>
@@ -22,9 +23,9 @@
 
   <div id="site-footer"></div>
 
-  <script src="static/js/data.js"></script>
-  <script src="static/js/art.js"></script>
-  <script src="static/js/app.js"></script>
-  <script src="static/js/pages.js"></script>
+  <script src="{% static 'static/js/data.js' %}"></script>
+  <script src="{% static 'static/js/art.js' %}"></script>
+  <script src="{% static 'static/js/app.js' %}"></script>
+  <script src="{% static 'static/js/pages.js' %}"></script>
 </body>
 </html>
